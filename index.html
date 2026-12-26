@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#d8f1ff">
+  <title>¡Estás Convocado! Cumple 11 de Yzan</title>
+  <style>
+    :root{--bg-top:#d8f1ff;--bg-mid:#eef9ff;--primary:#0ea5e9;--primary-dark:#0284c7;--primary-deep:#0369a1;--accent:#e0f2fe;--text:#0f172a;--muted:#475569;--border:#bae6fd;--shadow:0 14px 34px rgba(2,132,199,.12)}
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:linear-gradient(180deg,var(--bg-top),var(--bg-mid) 45%,#fff);color:var(--text);min-height:100vh;padding:18px 14px 42px;line-height:1.5}
+    .container{max-width:540px;margin:auto}.topbar{text-align:center;margin-bottom:14px}.pill,.badge{display:inline-block;border-radius:999px;font-weight:800;text-transform:uppercase;letter-spacing:.07em}.pill{background:#fff;color:var(--primary-deep);border:1.5px solid var(--border);padding:6px 14px;font-size:.78rem;box-shadow:0 4px 12px rgba(2,132,199,.08)}
+    .card{background:#fff;border:1.5px solid var(--border);border-radius:24px;padding:22px 20px;margin-bottom:16px;box-shadow:var(--shadow)}.hero{text-align:center;padding:26px 20px;background:linear-gradient(160deg,#fff,#f0f9ff)}.badge{background:var(--accent);color:var(--primary-deep);font-size:.78rem;padding:6px 12px;margin-bottom:12px}
+    h1{font-size:2rem;line-height:1.15;color:var(--primary-deep);margin-bottom:8px;font-weight:900}.subtitle{color:var(--muted);font-size:.98rem;margin-bottom:18px}.countdown{background:#f0f9ff;border:1.5px solid var(--border);border-radius:18px;padding:14px 10px}.countdown-label,.label{font-size:.76rem;font-weight:800;text-transform:uppercase;letter-spacing:.07em;color:var(--primary-dark);margin-bottom:10px}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.unit{background:#fff;border:1px solid var(--border);border-radius:14px;padding:10px 6px}.num{display:block;font-size:1.45rem;font-weight:900;color:var(--primary-deep);line-height:1.1}.unit span:last-child{display:block;font-size:.7rem;font-weight:700;color:var(--muted);text-transform:uppercase;margin-top:3px}
+    h2{font-size:1.15rem;font-weight:800;color:var(--primary-deep);margin-bottom:12px}.info-list{display:grid;gap:10px;margin-bottom:16px}.info-row{background:#f8fcff;border:1px solid #e0f2fe;border-radius:14px;padding:12px 14px}.label{display:block;font-size:.74rem;letter-spacing:.05em;margin-bottom:2px}.value{font-size:.98rem;font-weight:700}.btn-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;width:100%;padding:13px 16px;border-radius:14px;border:0;font-size:.94rem;font-weight:800;text-decoration:none;cursor:pointer;transition:transform .12s ease,background .15s ease}.btn:active{transform:scale(.98)}.primary{background:linear-gradient(135deg,var(--primary),var(--primary-dark));color:#fff;box-shadow:0 8px 18px rgba(14,165,233,.25)}.secondary{background:#e0f2fe;color:var(--primary-deep);border:1px solid var(--border)}
+    .alias{background:#f0f9ff;border:1.5px dashed #38bdf8;border-radius:16px;padding:14px;text-align:center;margin-bottom:12px}.alias-code{font-size:1.35rem;font-weight:900;color:var(--primary-deep);letter-spacing:.04em;display:block;margin-bottom:6px}.holder{font-size:.9rem;font-weight:600}.feedback{font-size:.84rem;color:var(--primary-deep);font-weight:700;text-align:center;min-height:20px;margin-top:8px}.field{margin-bottom:14px}.field label{display:block;font-size:.8rem;font-weight:800;text-transform:uppercase;letter-spacing:.05em;color:var(--primary-deep);margin-bottom:6px}.input{width:100%;padding:12px 14px;border-radius:14px;border:1.5px solid var(--border);background:#f8fcff;font-size:.98rem;color:var(--text)}.input:focus{border-color:var(--primary);outline:2px solid #bae6fd}.choices{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px}.choice{padding:12px 10px;border-radius:14px;border:1.5px solid var(--border);background:#f8fcff;color:var(--text);font-weight:800;font-size:.9rem;cursor:pointer}.choice.active{background:#e0f2fe;border-color:var(--primary-dark);color:var(--primary-deep)}.helper,.footer{text-align:center;color:var(--muted);font-size:.84rem;margin-top:8px}.footer{font-size:.85rem}
+    @media(max-width:440px){h1{font-size:1.7rem}.btn-row{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <main class="container">
+    <div class="topbar"><span class="pill">⚽ Partido #11 de Yzan</span></div>
+    <section class="card hero">
+      <span class="badge">Convocatoria Oficial</span>
+      <h1>Cumple 11 de Yzan</h1>
+      <p class="subtitle">¡Te espero para festejar a pura pelota y alegría!</p>
+      <div class="countdown">
+        <p class="countdown-label">Falta para el pitazo inicial</p>
+        <div class="grid" aria-label="Cuenta regresiva">
+          <div class="unit"><span class="num" id="days">00</span><span>Días</span></div>
+          <div class="unit"><span class="num" id="hours">00</span><span>Horas</span></div>
+          <div class="unit"><span class="num" id="minutes">00</span><span>Min</span></div>
+          <div class="unit"><span class="num" id="seconds">00</span><span>Seg</span></div>
+        </div>
+      </div>
+    </section>
+    <section class="card">
+      <h2>📅 Datos del Partido</h2>
+      <div class="info-list">
+        <div class="info-row"><span class="label">Fecha</span><span class="value">29 de diciembre</span></div>
+        <div class="info-row"><span class="label">Horario</span><span class="value">A partir de las 19:00 hs</span></div>
+        <div class="info-row"><span class="label">Lugar</span><span class="value">Colegiales 60, Club Ciudadela</span></div>
+      </div>
+      <div class="btn-row">
+        <a class="btn primary" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Cumple+11+de+Yzan&amp;dates=20261229T190000/20261229T230000&amp;details=Festejo+de+los+11+a%C3%B1os+de+Yzan&amp;location=Colegiales+60,+Club+Ciudadela" target="_blank" rel="noopener noreferrer">🗓️ Agendar</a>
+        <a class="btn secondary" href="https://www.google.com/maps/search/?api=1&amp;query=Colegiales+60,+Club+Ciudadela" target="_blank" rel="noopener noreferrer">📍 Ver Mapa</a>
+      </div>
+    </section>
+    <section class="card">
+      <h2>🎁 Regalo</h2>
+      <p class="subtitle" style="margin-bottom:12px">Si querés y no sabés qué regalarme, te dejo mi alias:</p>
+      <div class="alias"><span class="alias-code" id="aliasText">YZAN.CUMPLE</span><p class="holder">El nombre de la cuenta tiene que decir: <strong>Uriana O. Casas Rivas</strong></p></div>
+      <button class="btn secondary" type="button" id="copyAliasBtn">📋 Copiar Alias</button>
+      <div class="feedback" id="copyFeedback" aria-live="polite"></div>
+    </section>
+    <section class="card" id="confirmar-asistencia">
+      <h2>✅ Confirmar Asistencia</h2>
+      <p class="subtitle" style="margin-bottom:14px">Escribí tu nombre, elegí si venís y tocá el botón para confirmar por WhatsApp.</p>
+      <div class="field"><label for="guestName">Tu nombre</label><input class="input" type="text" id="guestName" placeholder="Ej: Mateo, Lucas, Sofía..." autocomplete="name"></div>
+      <div class="choices"><button class="choice active" type="button" id="btnYes" aria-pressed="true">⚽ ¡Sí, voy!</button><button class="choice" type="button" id="btnNo" aria-pressed="false">🙌 No puedo ir</button></div>
+      <a class="btn primary" id="whatsappConfirmLink" href="#" target="_blank" rel="noopener noreferrer">💬 Confirmar por WhatsApp</a>
+      <p class="helper">Se abrirá WhatsApp directo con el mensaje listo para enviar.</p>
+    </section>
+    <p class="footer">¡Nos vemos el 29 de diciembre en el Club Ciudadela! ⚽</p>
+  </main>
+  <script>
+    const WHATSAPP_PHONE = "5492974789512";
+    const EVENT_DATE = new Date(2026, 11, 29, 19, 0, 0).getTime();
+    function updateCountdown() {
+      const diff = Math.max(0, EVENT_DATE - Date.now());
+      document.getElementById("days").textContent = String(Math.floor(diff / 86400000)).padStart(2, "0");
+      document.getElementById("hours").textContent = String(Math.floor(diff / 3600000) % 24).padStart(2, "0");
+      document.getElementById("minutes").textContent = String(Math.floor(diff / 60000) % 60).padStart(2, "0");
+      document.getElementById("seconds").textContent = String(Math.floor(diff / 1000) % 60).padStart(2, "0");
+    }
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+    document.getElementById("copyAliasBtn").addEventListener("click", async () => {
+      const alias = document.getElementById("aliasText").textContent.trim();
+      const feedback = document.getElementById("copyFeedback");
+      try {
+        if (navigator.clipboard && window.isSecureContext) {
+          await navigator.clipboard.writeText(alias);
+          feedback.textContent = "¡Alias copiado! Recordá verificar que el titular sea Uriana O. Casas Rivas.";
+          return;
+        }
+      } catch (error) {}
+      const temporaryInput = document.createElement("textarea");
+      temporaryInput.value = alias;
+      temporaryInput.setAttribute("readonly", "");
+      temporaryInput.style.position = "fixed";
+      temporaryInput.style.left = "-9999px";
+      document.body.appendChild(temporaryInput);
+      temporaryInput.select();
+      let copied = false;
+      try { copied = document.execCommand("copy"); } catch (error) {}
+      temporaryInput.remove();
+      feedback.textContent = copied ? "¡Alias copiado! Recordá verificar que el titular sea Uriana O. Casas Rivas." : "No se pudo copiar automáticamente. Mantené presionado este alias para copiarlo: " + alias;
+    });
+    let attending = true;
+    const btnYes = document.getElementById("btnYes");
+    const btnNo = document.getElementById("btnNo");
+    const guestNameInput = document.getElementById("guestName");
+    const waLink = document.getElementById("whatsappConfirmLink");
+    function updateWhatsAppLink() {
+      const guestLabel = guestNameInput.value.trim() || "[Mi nombre]";
+      const text = attending
+        ? `¡Hola! Soy ${guestLabel} y confirmo que voy al cumple 11 de Yzan el 29 de diciembre a partir de las 19:00 hs en Colegiales 60, Club Ciudadela.`
+        : `¡Hola! Soy ${guestLabel}, te aviso que esta vez no voy a poder ir al cumple 11 de Yzan el 29 de diciembre.`;
+      waLink.href = `https://wa.me/${WHATSAPP_PHONE}?text=${encodeURIComponent(text)}`;
+    }
+    btnYes.addEventListener("click", () => { attending = true; btnYes.classList.add("active"); btnNo.classList.remove("active"); btnYes.setAttribute("aria-pressed", "true"); btnNo.setAttribute("aria-pressed", "false"); updateWhatsAppLink(); });
+    btnNo.addEventListener("click", () => { attending = false; btnNo.classList.add("active"); btnYes.classList.remove("active"); btnNo.setAttribute("aria-pressed", "true"); btnYes.setAttribute("aria-pressed", "false"); updateWhatsAppLink(); });
+    guestNameInput.addEventListener("input", updateWhatsAppLink);
+    updateWhatsAppLink();
+  </script>
+</body>
+</html>
